@@ -1,0 +1,152 @@
+[
+  {
+    "assessment_id": "SHL-NUM01",
+    "name": "Numerical Reasoning Test",
+    "skills_measured": ["numerical_reasoning", "problem_solving", "data_interpretation"],
+    "difficulty_level": "medium",
+    "duration_minutes": 30,
+    "industries": ["general", "finance", "consulting"],
+    "job_families": ["data_analytics", "finance", "consulting"],
+    "description": "Measures ability to interpret and analyze numerical data in business contexts"
+  },
+  {
+    "assessment_id": "SHL-VER01",
+    "name": "Verbal Reasoning Test",
+    "skills_measured": ["verbal_reasoning", "critical_thinking", "comprehension"],
+    "difficulty_level": "medium",
+    "duration_minutes": 25,
+    "industries": ["general", "legal", "consulting"],
+    "job_families": ["management", "legal", "consulting", "hr"],
+    "description": "Assesses ability to understand and evaluate written information"
+  },
+  {
+    "assessment_id": "SHL-IND01",
+    "name": "Inductive Reasoning Test",
+    "skills_measured": ["logical_reasoning", "pattern_recognition", "problem_solving"],
+    "difficulty_level": "hard",
+    "duration_minutes": 25,
+    "industries": ["general", "technology", "engineering"],
+    "job_families": ["engineering", "research", "data_analytics"],
+    "description": "Evaluates ability to identify patterns and logical rules"
+  },
+  {
+    "assessment_id": "SHL-DED01",
+    "name": "Deductive Reasoning Test",
+    "skills_measured": ["logical_reasoning", "critical_thinking", "analytical_skills"],
+    "difficulty_level": "hard",
+    "duration_minutes": 30,
+    "industries": ["general", "technology", "consulting"],
+    "job_families": ["engineering", "consulting", "management"],
+    "description": "Tests ability to draw logical conclusions from given premises"
+  },
+  {
+    "assessment_id": "SHL-COD01",
+    "name": "Coding Assessment - Python",
+    "skills_measured": ["python", "problem_solving", "algorithms", "data_structures"],
+    "difficulty_level": "hard",
+    "duration_minutes": 60,
+    "industries": ["technology", "finance"],
+    "job_families": ["software_development", "data_analytics", "engineering"],
+    "description": "Practical coding test assessing Python programming proficiency"
+  },
+  {
+    "assessment_id": "SHL-COD02",
+    "name": "Coding Assessment - JavaScript",
+    "skills_measured": ["javascript", "problem_solving", "algorithms", "web_development"],
+    "difficulty_level": "hard",
+    "duration_minutes": 60,
+    "industries": ["technology"],
+    "job_families": ["software_development", "web_development"],
+    "description": "Practical coding test assessing JavaScript programming proficiency"
+  },
+  {
+    "assessment_id": "SHL-COD03",
+    "name": "Coding Assessment - SQL",
+    "skills_measured": ["sql", "data_analysis", "database_management", "problem_solving"],
+    "difficulty_level": "medium",
+    "duration_minutes": 45,
+    "industries": ["technology", "finance", "retail"],
+    "job_families": ["data_analytics", "software_development", "business_intelligence"],
+    "description": "Tests SQL querying and database manipulation skills"
+  },
+  {
+    "assessment_id": "SHL-PER01",
+    "name": "Occupational Personality Questionnaire",
+    "skills_measured": ["personality_assessment", "behavioral_traits", "work_style"],
+    "difficulty_level": "easy",
+    "duration_minutes": 40,
+    "industries": ["general"],
+    "job_families": ["general", "management", "hr", "sales"],
+    "description": "Comprehensive personality assessment for workplace behavior prediction"
+  },
+  {
+    "assessment_id": "SHL-SIT01",
+    "name": "Situational Judgment Test - Leadership",
+    "skills_measured": ["leadership", "decision_making", "interpersonal_skills", "judgment"],
+    "difficulty_level": "medium",
+    "duration_minutes": 35,
+    "industries": ["general"],
+    "job_families": ["management", "hr", "consulting"],
+    "description": "Assesses judgment and decision-making in leadership scenarios"
+  },
+  {
+    "assessment_id": "SHL-SIT02",
+    "name": "Situational Judgment Test - Customer Service",
+    "skills_measured": ["customer_service", "communication", "problem_solving", "empathy"],
+    "difficulty_level": "easy",
+    "duration_minutes": 30,
+    "industries": ["retail", "hospitality", "general"],
+    "job_families": ["customer_service", "sales", "hospitality"],
+    "description": "Evaluates judgment in customer-facing scenarios"
+  },
+  {
+    "assessment_id": "SHL-DAT01",
+    "name": "Data Analysis Assessment",
+    "skills_measured": ["data_analysis", "statistics", "problem_solving", "excel"],
+    "difficulty_level": "medium",
+    "duration_minutes": 50,
+    "industries": ["technology", "finance", "consulting"],
+    "job_families": ["data_analytics", "business_intelligence", "finance"],
+    "description": "Comprehensive test of data analysis and interpretation skills"
+  },
+  {
+    "assessment_id": "SHL-MAN01",
+    "name": "Management Scenarios Test",
+    "skills_measured": ["management", "leadership", "decision_making", "strategic_thinking"],
+    "difficulty_level": "hard",
+    "duration_minutes": 45,
+    "industries": ["general"],
+    "job_families": ["management", "consulting", "operations"],
+    "description": "Advanced assessment for management and strategic decision-making"
+  },
+  {
+    "assessment_id": "SHL-MEC01",
+    "name": "Mechanical Comprehension Test",
+    "skills_measured": ["mechanical_reasoning", "physics", "problem_solving", "spatial_reasoning"],
+    "difficulty_level": "medium",
+    "duration_minutes": 30,
+    "industries": ["manufacturing", "engineering", "automotive"],
+    "job_families": ["engineering", "manufacturing", "technician"],
+    "description": "Tests understanding of mechanical and physical principles"
+  },
+  {
+    "assessment_id": "SHL-CHK01",
+    "name": "Checking Test",
+    "skills_measured": ["attention_to_detail", "accuracy", "speed", "data_entry"],
+    "difficulty_level": "easy",
+    "duration_minutes": 20,
+    "industries": ["general", "finance", "healthcare"],
+    "job_families": ["administrative", "finance", "data_entry"],
+    "description": "Assesses accuracy and speed in checking detailed information"
+  },
+  {
+    "assessment_id": "SHL-SAL01",
+    "name": "Sales Assessment",
+    "skills_measured": ["sales", "communication", "persuasion", "customer_service"],
+    "difficulty_level": "medium",
+    "duration_minutes": 35,
+    "industries": ["retail", "technology", "general"],
+    "job_families": ["sales", "business_development", "customer_service"],
+    "description": "Evaluates sales aptitude and customer engagement skills"
+  }
+]

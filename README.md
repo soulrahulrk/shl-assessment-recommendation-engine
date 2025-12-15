@@ -45,15 +45,44 @@ Final Score = 0.4 × Competency Match
 
 ---
 
-## Quick Start
+## Getting Started
 
-### 1. Install Dependencies
+### Prerequisites
+
+- **Python 3.9+** (tested on Python 3.13)
+- **pip** (Python package manager)
+- **Git** (to clone the repository)
+
+### Installation & Setup
+
+#### 1. Clone the Repository
+
+```bash
+git clone https://github.com/soulrahulrk/shl-assessment-recommendation-engine.git
+cd shl-assessment-recommendation-engine
+```
+
+#### 2. Create Virtual Environment (Recommended)
+
+**On Windows:**
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**On macOS/Linux:**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+#### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Run the Server
+#### 4. Run the Server
 
 ```bash
 uvicorn app.main:app --reload
@@ -61,8 +90,21 @@ uvicorn app.main:app --reload
 
 Server starts at `http://localhost:8000`
 
-### 3. Test the API
+You should see:
+```
+✓ Loaded 15 assessments from catalogue
+INFO:     Uvicorn running on http://127.0.0.1:8000
+```
 
+#### 5. Access Interactive API Documentation
+
+Open your browser and navigate to:
+- **Swagger UI**: http://localhost:8000/docs
+- **ReDoc**: http://localhost:8000/redoc
+
+#### 6. Test the API
+
+**Using curl:**
 ```bash
 curl -X POST "http://localhost:8000/api/v1/recommend" \
   -H "Content-Type: application/json" \
@@ -72,6 +114,54 @@ curl -X POST "http://localhost:8000/api/v1/recommend" \
     "industry": "technology",
     "max_duration_minutes": 60
   }'
+```
+
+**Using Python:**
+```python
+import requests
+
+response = requests.post(
+    "http://localhost:8000/api/v1/recommend",
+    json={
+        "skills": ["python", "sql", "data_analysis"],
+        "experience_level": "mid",
+        "industry": "technology",
+        "max_duration_minutes": 60
+    }
+)
+
+print(response.json())
+```
+
+#### 7. Run Tests
+
+```bash
+# Run all tests
+pytest
+
+# Run with verbose output
+pytest -v
+
+# Run specific test file
+pytest tests/test_scorer.py
+
+# Run with coverage report
+pytest --cov=app --cov-report=html
+```
+
+### Quick Health Check
+
+```bash
+curl http://localhost:8000/api/v1/health
+```
+
+Expected response:
+```json
+{
+  "status": "healthy",
+  "catalogue_loaded": true,
+  "assessment_count": 15
+}
 ```
 
 ---
@@ -257,6 +347,40 @@ Once the server is running:
 
 - **Swagger UI**: http://localhost:8000/docs
 - **ReDoc**: http://localhost:8000/redoc
+
+---
+
+## Troubleshooting
+
+### Common Issues
+
+**Issue: `ModuleNotFoundError: No module named 'fastapi'`**
+```bash
+# Ensure you've activated the virtual environment and installed dependencies
+pip install -r requirements.txt
+```
+
+**Issue: Port 8000 already in use**
+```bash
+# Use a different port
+uvicorn app.main:app --port 8001
+```
+
+**Issue: Tests failing**
+```bash
+# Ensure you're in the project root directory
+cd shl-assessment-recommendation-engine
+pytest -v
+```
+
+**Issue: Import errors when running tests**
+```bash
+# Install package in editable mode
+pip install -e .
+# Or add project root to PYTHONPATH
+export PYTHONPATH="${PYTHONPATH}:$(pwd)"  # Linux/Mac
+$env:PYTHONPATH="$PWD"  # Windows PowerShell
+```
 
 ---
 
